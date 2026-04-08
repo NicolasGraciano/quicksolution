@@ -14,10 +14,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_FILES["foto"])) {
 
     if (move_uploaded_file($_FILES["foto"]["tmp_name"], $ruta_final)) {
         $sql = "INSERT INTO fotos_servicios (ruta_imagen, categoria) VALUES ('$ruta_final', '$cat')";
-        mysqli_query($conn, $sql);
-        header("Location: galeria.php");
-    } else {
-        header("Location: admin.php?error=upload_failed");
-    }
+       if (mysqli_query($conn, $sql)){
+        header("Location: galeria.php?status=uploaded");
+        exit();
+       };
+       
+    } 
 }
 ?>

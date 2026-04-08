@@ -131,7 +131,7 @@
           </a>
           <a href="login.php" class="p-2 text-slate-400 hover:text-primary transition-all" title="Admin Portal">
             <span class="material-icons">admin_panel_settings</span>
-        </a>
+          </a>
         </nav>
 
         <div class="md:hidden">
@@ -494,18 +494,22 @@
               <input type="email" id="reply_to" name="email" required placeholder="john@email.com"
                 class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm" />
             </div>
+
+            <div style="display:none;">
+              <input type="text" name="robot_check" value="">
+            </div>
+
             <div>
               <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2" for="service_type">Service
                 Needed</label>
-              <select id="service_type" name="service_type"
+              <select id="service_type" name="service"
                 class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm">
                 <option value="">Select a service...</option>
-                <option>Plumbing</option>
-                <option>Sewer</option>
-                <option>Drain Cleaning</option>
-                <option>Boiler &amp; Gas</option>
-                <option>Emergency Service</option>
-                <option>Other</option>
+                <option value="Plumbing">Plumbing</option>
+                <option value="Sewer">Sewer</option>
+                <option value="Drain Cleaning">Drain Cleaning</option>
+                <option value="Boiler & Gas">Boiler &amp; Gas</option>
+                <option value="Emergency Service">Other</option>
               </select>
             </div>
             <div>
@@ -515,6 +519,7 @@
                 placeholder="Please describe what you need help with..."
                 class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm resize-none"></textarea>
             </div>
+
             <button type="submit" id="submit-btn"
               class="w-full bg-primary hover:bg-orange-600 text-white font-extrabold uppercase tracking-wider py-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-base">
               <span class="material-icons text-sm">send</span> Send Message
