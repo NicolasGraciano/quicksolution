@@ -1,0 +1,6 @@
+<?php
+$conn = mysqli_connect("localhost", "root", "", "quicksolution_db");
+if (!$conn) {
+    die("Error de conexión: " . mysqli_connect_error());
+}
+?>

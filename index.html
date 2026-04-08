@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Quick Solution | Plumbing, Sewer & Drain Services</title>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Oswald:wght@500;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#f18f1e", // Naranja
+            secondary: "#0d3b66", // Azul Oscuro
+            accent: "#00b4d8", // Cyan
+            "background-light": "#f8f9fa",
+            "background-dark": "#121212",
+          },
+          fontFamily: {
+            display: ["Oswald", "sans-serif"],
+            sans: ["Inter", "sans-serif"],
+          },
+          borderRadius: { DEFAULT: "8px" },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .skew-bg {
+      clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+    }
+
+    .hero-clip {
+      clip-path: polygon(15% 0%, 100% 0%, 100% 100%, 0% 100%);
+    }
+
+    @media (max-width: 768px) {
+
+      .hero-clip,
+      .skew-bg {
+        clip-path: none;
+      }
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      width: 60px;
+      height: 60px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 8px 30px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+      text-decoration: none;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.12);
+      box-shadow: 0 12px 40px rgba(37, 211, 102, 0.6);
+    }
+
+    .whatsapp-float svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    .spinner {
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      border: 3px solid rgba(255, 255, 255, 0.4);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      vertical-align: middle;
+      margin-right: 6px;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 transition-colors duration-300 font-sans">
+  <header
+    class="sticky top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur shadow-sm border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <div class="flex items-center space-x-2">
+          <div
+            class="relative w-12 h-12 flex items-center justify-center rounded-full bg-white shadow-md border-2 border-accent overflow-hidden">
+            <span class="text-3xl font-bold text-accent italic">Q</span>
+            <div class="absolute inset-0 border-t-4 border-primary opacity-50"></div>
+          </div>
+          <div class="flex flex-col">
+            <span
+              class="font-display text-2xl leading-none font-bold text-secondary dark:text-white uppercase tracking-tight">Quick
+              Solution</span>
+            <span class="text-[10px] text-primary font-bold uppercase tracking-widest">Since 2015</span>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex space-x-8 items-center">
+          <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Home</a>
+          <a class="text-sm font-semibold hover:text-primary transition-colors" href="#services">Services</a>
+          <a class="text-sm font-semibold hover:text-primary transition-colors" href="#about">About</a>
+          <a class="text-sm font-semibold hover:text-primary transition-colors" href="#contact">Contact</a>
+          <a class="bg-secondary text-white px-5 py-2.5 rounded-full font-bold flex items-center gap-2 hover:bg-slate-800 transition-all"
+            href="tel:8457988436">
+            <span class="material-icons text-sm">phone</span> 845.798.8436
+          </a>
+          <a href="login.php" class="p-2 text-slate-400 hover:text-primary transition-all" title="Admin Portal">
+            <span class="material-icons">admin_panel_settings</span>
+        </a>
+        </nav>
+
+        <div class="md:hidden">
+          <button class="p-2 text-slate-600 dark:text-slate-300">
+            <span class="material-icons">menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden bg-secondary">
+      <div class="absolute inset-0 bg-primary skew-bg w-7/12 hidden lg:block"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative flex flex-col lg:flex-row items-center">
+        <div class="w-full lg:w-1/2 py-20 lg:py-32 z-10 text-white">
+          <div
+            class="inline-flex items-center space-x-2 bg-white/10 px-4 py-1.5 rounded-full mb-6 backdrop-blur-sm border border-white/20">
+            <span class="material-icons text-primary text-sm text-white">verified</span>
+            <span class="text-sm font-bold tracking-wide uppercase">Fully Insured & Licensed</span>
+          </div>
+          <h1 class="text-5xl lg:text-7xl font-display font-bold uppercase italic leading-[0.9] mb-6 drop-shadow-lg">
+            Your Secure <br />Solution <br />With Us
+          </h1>
+          <p class="text-lg lg:text-xl opacity-90 mb-10 max-w-lg leading-relaxed font-light">
+            Professional plumbing, sewer, and drain services you can rely on.
+            Serving our community with integrity since 2015.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button
+              class="bg-white text-secondary hover:bg-slate-100 px-8 py-4 rounded font-extrabold uppercase tracking-wider transition-all shadow-xl">
+              Request Free Estimate
+            </button>
+            <button
+              class="bg-transparent border-2 border-white/30 hover:border-white px-8 py-4 rounded font-extrabold uppercase tracking-wider transition-all">
+              Our Services
+            </button>
+          </div>
+        </div>
+
+        <div class="w-full lg:w-1/2 h-96 lg:h-[600px] relative">
+          <div class="absolute inset-0 lg:hero-clip overflow-hidden shadow-2xl">
+            <img alt="Professional Technician" class="w-full h-full object-cover"
+              src="https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&q=80" />
+            <div class="absolute bottom-10 left-10 right-10 flex flex-col md:flex-row gap-4">
+              <div class="bg-white/90 backdrop-blur p-4 rounded shadow-lg flex items-center gap-4 flex-1">
+                <span class="material-icons text-primary text-3xl">sentiment_very_satisfied</span>
+                <div>
+                  <p class="text-xs font-bold text-slate-500 uppercase">
+                    Happy Clients
+                  </p>
+                  <p class="text-xl font-bold text-secondary">5,000+</p>
+                </div>
+              </div>
+              <div class="bg-white/90 backdrop-blur p-4 rounded shadow-lg flex items-center gap-4 flex-1">
+                <span class="material-icons text-primary text-3xl">handyman</span>
+                <div>
+                  <p class="text-xs font-bold text-slate-500 uppercase">
+                    Jobs Done
+                  </p>
+                  <p class="text-xl font-bold text-secondary">10,000+</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 bg-slate-50 dark:bg-slate-800/50 border-y border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="flex items-center space-x-4 p-4">
+            <div class="flex-shrink-0 w-12 h-12 bg-primary flex items-center justify-center rounded-lg shadow-lg">
+              <span class="material-icons text-white">payments</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-xl dark:text-white">Good Prices</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400">
+                Competitive & transparent pricing
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-4 p-4">
+            <div class="flex-shrink-0 w-12 h-12 bg-secondary flex items-center justify-center rounded-lg shadow-lg">
+              <span class="material-icons text-white">gavel</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-xl dark:text-white">
+                Responsibility
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400">
+                We stand behind all our work
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-4 p-4">
+            <div class="flex-shrink-0 w-12 h-12 bg-accent flex items-center justify-center rounded-lg shadow-lg">
+              <span class="material-icons text-white">verified_user</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-xl dark:text-white">Reliability</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400">
+                On-time service guaranteed
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-white dark:bg-background-dark" id="services">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-primary font-display text-lg font-bold tracking-[0.2em] uppercase mb-4">
+            Our Services
+          </h2>
+          <h3
+            class="text-4xl md:text-5xl font-display font-bold text-secondary dark:text-white uppercase mb-6 leading-tight">
+            Expert solutions for every need
+          </h3>
+          <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <a href="services.php">
+            <div
+              class="group p-8 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+              <div
+                class="w-16 h-16 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                <span class="material-icons text-3xl">water_damage</span>
+              </div>
+              <h4 class="text-xl font-bold mb-4 dark:text-white">Plumbing</h4>
+              <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                Expert repairs, installations, and maintenance for all your
+                home plumbing needs.
+              </p>
+              <ul class="space-y-2 text-sm font-medium">
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Leak Repairs
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Pipe Installation
+                </li>
+              </ul>
+            </div>
+          </a>
+
+          <a href="services.html">
+            <div
+              class="group p-8 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+              <div
+                class="w-16 h-16 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                <span class="material-icons text-3xl">plumbing</span>
+              </div>
+              <h4 class="text-xl font-bold mb-4 dark:text-white">Sewer</h4>
+              <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                Complete sewer line inspections, cleaning, and professional
+                repair services.
+              </p>
+              <ul class="space-y-2 text-sm font-medium">
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Camera Inspections
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Line Replacement
+                </li>
+              </ul>
+            </div>
+          </a>
+
+          <a href="services.html">
+            <div
+              class="group p-8 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+              <div
+                class="w-16 h-16 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                <span class="material-icons text-3xl">waves</span>
+              </div>
+              <h4 class="text-xl font-bold mb-4 dark:text-white">
+                Drain Services
+              </h4>
+              <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                Fast and effective clearing of clogged drains for sinks,
+                showers, and main lines.
+              </p>
+              <ul class="space-y-2 text-sm font-medium">
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Hydro-Jetting
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Unclogging
+                </li>
+              </ul>
+            </div>
+          </a>
+
+          <a href="services.html">
+            <div
+              class="group p-8 rounded-2xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+              <div
+                class="w-16 h-16 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                <span class="material-icons text-3xl">hot_tub</span>
+              </div>
+              <h4 class="text-xl font-bold mb-4 dark:text-white">
+                Boilers & Gas
+              </h4>
+              <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                Comprehensive service for boilers, gas, propane, and oil
+                heating systems.
+              </p>
+              <ul class="space-y-2 text-sm font-medium">
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Gas & Propane
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="material-icons text-xs text-primary">check_circle</span>
+                  Oil Systems
+                </li>
+              </ul>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 relative bg-secondary overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div
+          class="bg-primary p-12 lg:p-16 rounded-[40px] shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-12 text-white">
+          <div class="max-w-2xl text-center lg:text-left">
+            <h2 class="text-4xl lg:text-5xl font-display font-bold uppercase italic leading-tight mb-6">
+              Need an emergency repair? <br />Call us right now!
+            </h2>
+            <p class="text-xl opacity-90 font-medium">
+              Our team is ready to provide quick and effective solutions for
+              any plumbing or sewer emergency.
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <a class="text-4xl lg:text-6xl font-display font-black mb-4 hover:scale-105 transition-transform inline-block"
+              href="tel:8457988436">
+              845.798.8436
+            </a>
+            <p class="text-sm font-bold uppercase tracking-widest bg-secondary px-4 py-1 rounded">
+              24/7 Available for Emergencies
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT FORM -->
+  <section class="py-24 bg-white dark:bg-background-dark" id="contact">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-primary font-display text-lg font-bold tracking-[0.2em] uppercase mb-4">
+          Get In Touch
+        </h2>
+        <h3
+          class="text-4xl md:text-5xl font-display font-bold text-secondary dark:text-white uppercase mb-6 leading-tight">
+          Request a Free Estimate
+        </h3>
+        <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+        <!-- Info -->
+        <div class="space-y-8">
+          <div class="flex items-start gap-5">
+            <div class="flex-shrink-0 w-14 h-14 bg-primary rounded-2xl flex items-center justify-center shadow-lg">
+              <span class="material-icons text-white text-2xl">phone</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg dark:text-white mb-1">Call Us</h4>
+              <a href="tel:8457988436"
+                class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors text-lg font-semibold">845.798.8436</a>
+              <p class="text-sm text-slate-500 mt-1">
+                Free estimates always available
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start gap-5">
+            <div class="flex-shrink-0 w-14 h-14 bg-secondary rounded-2xl flex items-center justify-center shadow-lg">
+              <span class="material-icons text-white text-2xl">email</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg dark:text-white mb-1">Email Us</h4>
+              <a href="mailto:quicksolutionpl2015@gmail.com"
+                class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors font-semibold break-all">quicksolutionpl2015@gmail.com</a>
+              <p class="text-sm text-slate-500 mt-1">
+                We'll reply within 24 hours
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-2xl p-6 flex items-center gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#25d366" class="w-10 h-10 flex-shrink-0">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            <div>
+              <p class="font-bold text-slate-800 dark:text-white">
+                Chat on WhatsApp
+              </p>
+              <a href="https://wa.me/18457988436" target="_blank"
+                class="text-green-600 font-semibold hover:underline">Send us a message →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div
+          class="bg-slate-50 dark:bg-slate-800 rounded-3xl p-8 shadow-xl border border-slate-100 dark:border-slate-700">
+          <div id="form-success" class="hidden mb-6 bg-green-50 border border-green-200 rounded-2xl p-6 text-center">
+            <span class="material-icons text-green-500 text-4xl mb-2 block">check_circle</span>
+            <h4 class="font-bold text-green-800 text-lg mb-1">
+              Message Sent!
+            </h4>
+            <p class="text-green-700 text-sm">
+              We'll contact you shortly. Thank you!
+            </p>
+          </div>
+          <div id="form-error" class="hidden mb-6 bg-red-50 border border-red-200 rounded-2xl p-6 text-center">
+            <span class="material-icons text-red-500 text-4xl mb-2 block">error</span>
+            <h4 class="font-bold text-red-800 text-lg mb-1">
+              Something went wrong
+            </h4>
+            <p class="text-red-700 text-sm">
+              Please try again or call us directly at 845.798.8436
+            </p>
+          </div>
+
+          <form action="guardar_contacto.php" method="POST" id="contact-form" class="space-y-5" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2" for="from_name">Full Name
+                  *</label>
+                <input type="text" id="from_name" name="name" required placeholder="John Smith"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2" for="phone">Phone Number
+                  *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="(845) 000-0000"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2" for="reply_to">Email
+                Address *</label>
+              <input type="email" id="reply_to" name="email" required placeholder="john@email.com"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2" for="service_type">Service
+                Needed</label>
+              <select id="service_type" name="service_type"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm">
+                <option value="">Select a service...</option>
+                <option>Plumbing</option>
+                <option>Sewer</option>
+                <option>Drain Cleaning</option>
+                <option>Boiler &amp; Gas</option>
+                <option>Emergency Service</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2" for="message">Describe the
+                Problem *</label>
+              <textarea id="message" name="message" rows="4" required
+                placeholder="Please describe what you need help with..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm resize-none"></textarea>
+            </div>
+            <button type="submit" id="submit-btn"
+              class="w-full bg-primary hover:bg-orange-600 text-white font-extrabold uppercase tracking-wider py-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 text-base">
+              <span class="material-icons text-sm">send</span> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-white py-16" id="contact">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+        <div>
+          <div class="flex items-center space-x-2 mb-6">
+            <div class="w-10 h-10 flex items-center justify-center rounded-full bg-white">
+              <span class="text-2xl font-bold text-accent italic">Q</span>
+            </div>
+            <span class="font-display text-xl font-bold uppercase tracking-tight">Quick Solution</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6">
+            Dedicated to providing the best plumbing and sewer services with a
+            focus on reliability, responsibility, and fair pricing.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg mb-6 uppercase tracking-wider">
+            Contact Info
+          </h4>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3 text-slate-400">
+              <span class="material-icons text-primary mt-0.5">phone</span>
+              <div>
+                <p class="text-white font-bold">845.798.8436</p>
+                <p class="text-xs">Call us for a free estimate</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3 text-slate-400">
+              <span class="material-icons text-primary mt-0.5">email</span>
+              <div>
+                <p class="text-white font-bold break-all">
+                  quicksolutionpl2015@gmail.com
+                </p>
+                <p class="text-xs">Email our support team</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-lg mb-6 uppercase tracking-wider">
+            Quick Links
+          </h4>
+          <ul class="space-y-3 text-slate-400">
+            <li>
+              <a class="hover:text-primary transition-colors" href="#">Home Page</a>
+            </li>
+            <li>
+              <a class="hover:text-primary transition-colors" href="#services">Our Services</a>
+            </li>
+            <li>
+              <a class="hover:text-primary transition-colors" href="#">Free Estimate</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-center items-center gap-4 text-xs text-slate-500 uppercase font-bold tracking-widest">
+        <p>© 2026 Quick Solution Plumbing & Sewer. All Rights Reserved.</p>
+        <!-- <div class="flex gap-6">
+            <a class="hover:text-white transition-colors" href="#"
+              >Privacy Policy</a
+            >
+            <a class="hover:text-white transition-colors" href="#"
+              >Terms of Service</a
+            >
+          </div> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/18457988436" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- EMAILJS -->
+  <script>
+    // ╔══════════════════════════════════════════════╗
+    // ║  REEMPLAZA ESTOS 3 VALORES CON LOS TUYOS    ║
+    // ║  de emailjs.com (es gratis)                 ║
+    // ╚══════════════════════════════════════════════╝
+    const EMAILJS_PUBLIC_KEY = "TU_PUBLIC_KEY"; // Account > API Keys
+    const EMAILJS_SERVICE_ID = "TU_SERVICE_ID"; // Email Services
+    const EMAILJS_TEMPLATE_ID = "TU_TEMPLATE_ID"; // Email Templates
+    // ═══════════════════════════════════════════════
+
+    emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+
+    const form = document.getElementById("contact-form");
+    const submitBtn = document.getElementById("submit-btn");
+    const successEl = document.getElementById("form-success");
+    const errorEl = document.getElementById("form-error");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      // Validación
+      let valid = true;
+      form.querySelectorAll("[required]").forEach((field) => {
+        if (!field.value.trim()) {
+          field.classList.add("border-red-400", "ring-1", "ring-red-400");
+          valid = false;
+        } else {
+          field.classList.remove("border-red-400", "ring-1", "ring-red-400");
+        }
+      });
+      if (!valid) return;
+
+      // Loading
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner"></span> Sending...';
+      successEl.classList.add("hidden");
+      errorEl.classList.add("hidden");
+
+      emailjs
+        .sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form)
+        .then(() => {
+          successEl.classList.remove("hidden");
+          form.reset();
+          successEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        })
+        .catch(() => {
+          errorEl.classList.remove("hidden");
+        })
+        .finally(() => {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML =
+            '<span class="material-icons text-sm">send</span> Send Message';
+        });
+    });
+  </script>
+</body>
+
+</html>
